@@ -18,7 +18,7 @@ A standalone [KeyczarTool Jar](http://code.google.com/p/keyczar/downloads/) comp
 
   * addkey --location=/path/to/keys _--status=(active|primary) --size=size --crypter=crypterLocation --padding=(OEAP|PKCS)_
 > Adds a new key to an existing key set. Optionally
-> specify a purpose, which is active by default. Optionally
+> specify a status, which is active by default. Optionally
 > specify a key size in bits. Also optionally specify the
 > location of a set of crypting keys, which will be used to
 > encrypt this key set. Padding is an optional parameter to specify the type of rsa padding to be used and it is only available in Java.
@@ -42,4 +42,4 @@ A standalone [KeyczarTool Jar](http://code.google.com/p/keyczar/downloads/) comp
   * revoke --location=/path/to/keys --version=versionNumber
 > Revokes the key of the given version number.
 > This key must have been scheduled for revocation by the
-> promote command. WARNING: The key will be destroyed.
+> demote command. WARNING: The key will be destroyed.
