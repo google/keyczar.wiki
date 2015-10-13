@@ -11,7 +11,7 @@ All keyCzar AesKey values have an attached HmacKey that is used for signing the 
 
 | OutputHeader | IV | Encrypt(M) | Sign(Preceding fields) |
 |:-------------|:---|:-----------|:-----------------------|
-| 5-byte H     | 16-byte IV | AES-CBC-PKCS5(IV, M) | HMAC-SHA1(H.IV.M)      |
+| 5-byte H     | 16-byte IV | AES-CBC-PKCS5(IV, M) | HMAC-SHA1(H.IV.AES-CBC-PKCS5(IV, M))      |
 
 (Let "." be a byte-wise concatenation operator.)
 
